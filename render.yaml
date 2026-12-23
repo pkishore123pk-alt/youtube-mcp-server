@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: hindi-youtube-automation-mcp
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    envVars:
+      - key: CHANNEL_NICHE
+        value: AI Stories
+      - key: VIDEO_LANGUAGE
+        value: Hindi
+      - key: DAILY_SHORTS_TARGET
+        value: "3"
+      - key: YT_CLIENT_ID
+        sync: false
+      - key: YT_CLIENT_SECRET
+        sync: false
+      - key: YT_REFRESH_TOKEN
+        sync: false
+      - key: VIDEO_API_KEY
+        sync: false
